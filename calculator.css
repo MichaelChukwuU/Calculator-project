@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #e6ebe3;
+}
+.main-container {
+  width: 90%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.grid-container {
+  background-color: #0f171a;
+  display: grid;
+  width: 500px;
+  height: 700px;
+  grid-template-columns: repeat(4, 0.3fr);
+  grid-template-rows: repeat(6, 0.5fr);
+  gap: 10px;
+  padding: 1.5rem;
+  color: white;
+  border-radius: 10px;
+}
+.keypads {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+.keypads:not(.display):hover {
+  background-color: #364449;
+  transform: scale(1.02);
+}
+.spec-btn {
+  background-color: #d38e1f;
+}
+.num {
+  background-color: #373737;
+}
+.display {
+  grid-column: span 4;
+  background-color: #72868d;
+  justify-content: flex-end;
+  padding-right: 20px;
+  font-size: 2.7rem;
+}
+.equals-btn {
+  grid-row: span 2;
+}
